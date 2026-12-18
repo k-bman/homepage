@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Abstract preview of a restaurant website">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c0c0f"/>
+      <stop offset="1" stop-color="#3b1518"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".8" cy=".3" r=".65">
+      <stop offset="0" stop-color="#fb7185" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#fb7185" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="food" cx=".4" cy=".35" r=".8">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset=".55" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#be123c"/>
+    </radialGradient>
+    <linearGradient id="cta" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffe8d6"/>
+      <stop offset="1" stop-color="#fecdd3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+
+  <!-- Top nav -->
+  <rect x="64" y="40" width="94" height="10" rx="5" fill="#ffe8d6" fill-opacity=".55"/>
+  <rect x="548" y="42" width="42" height="7" rx="3.5" fill="#ffe8d6" fill-opacity=".25"/>
+  <rect x="606" y="42" width="42" height="7" rx="3.5" fill="#ffe8d6" fill-opacity=".25"/>
+  <rect x="664" y="34" width="72" height="24" rx="12" fill="none" stroke="#ffe8d6" stroke-opacity=".35"/>
+
+  <!-- Left copy -->
+  <rect x="66" y="112" width="74" height="7" rx="3.5" fill="#fb7185"/>
+  <text x="62" y="210" font-family="Georgia, 'Times New Roman', serif" font-size="96" font-weight="700" fill="#ffe8d6">Harbor</text>
+  <text x="68" y="250" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="9" fill="#fbbf24">&amp; CO.</text>
+  <rect x="68" y="282" width="210" height="8" rx="4" fill="#ffe8d6" fill-opacity=".24"/>
+  <rect x="68" y="300" width="166" height="8" rx="4" fill="#ffe8d6" fill-opacity=".16"/>
+  <rect x="68" y="336" width="158" height="44" rx="22" fill="url(#cta)"/>
+  <text x="147" y="363" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#2a0e10">Reserve a table</text>
+  <g>
+    <circle cx="72" cy="412" r="13" fill="#fff" fill-opacity=".07"/>
+    <circle cx="94" cy="412" r="13" fill="#fff" fill-opacity=".07"/>
+    <circle cx="116" cy="412" r="13" fill="#fff" fill-opacity=".07"/>
+    <rect x="140" y="409" width="80" height="7" rx="3.5" fill="#ffe8d6" fill-opacity=".2"/>
+  </g>
+
+  <!-- Plate -->
+  <circle cx="600" cy="272" r="140" fill="#fff" fill-opacity=".035" stroke="#ffe8d6" stroke-opacity=".3" stroke-width="2"/>
+  <circle cx="600" cy="272" r="112" fill="none" stroke="#ffe8d6" stroke-opacity=".14" stroke-width="1.5"/>
+  <circle cx="600" cy="272" r="92" fill="url(#food)"/>
+  <circle cx="600" cy="272" r="92" fill="none" stroke="#881337" stroke-opacity=".35" stroke-width="2" stroke-dasharray="3 7"/>
+  <g>
+    <ellipse cx="572" cy="242" rx="30" ry="15" fill="#fde68a" fill-opacity=".9" transform="rotate(-24 572 242)"/>
+    <ellipse cx="622" cy="232" rx="26" ry="12" fill="#fdba74" fill-opacity=".95" transform="rotate(18 622 232)"/>
+    <ellipse cx="590" cy="286" rx="28" ry="14" fill="#fca5a5" fill-opacity=".85" transform="rotate(12 590 286)"/>
+    <ellipse cx="638" cy="282" rx="24" ry="11" fill="#fb7185" fill-opacity=".9" transform="rotate(-28 638 282)"/>
+    <ellipse cx="570" cy="306" rx="24" ry="10" fill="#4ade80" fill-opacity=".8" transform="rotate(-38 570 306)"/>
+    <ellipse cx="622" cy="324" rx="24" ry="10" fill="#22c55e" fill-opacity=".75" transform="rotate(24 622 324)"/>
+    <circle cx="604" cy="262" r="9" fill="#fff7ed" fill-opacity=".85"/>
+    <circle cx="646" cy="242" r="6" fill="#fff7ed" fill-opacity=".7"/>
+    <circle cx="556" cy="268" r="5" fill="#fff7ed" fill-opacity=".65"/>
+  </g>
+
+  <!-- Decorative rings -->
+  <circle cx="722" cy="92" r="34" fill="none" stroke="#fbbf24" stroke-opacity=".35" stroke-dasharray="3 9" stroke-linecap="round"/>
+  <circle cx="128" cy="462" r="0"/>
+</svg>
