@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- ✏️ REPLACE: your page title + search/social description -->
-  <title>Kevin Broman — Web Developer</title>
+  <title>Kevin Broman | Web Developer</title>
   <meta name="description" content="Portfolio of Kevin Broman, a web developer building fast, accessible and thoughtful websites and web apps.">
   <meta name="theme-color" content="#070a0f">
 
   <!-- Social sharing preview (used when your link is posted online) -->
-  <meta property="og:title" content="Kevin Broman — Web Developer">
+  <meta property="og:title" content="Kevin Broman | Web Developer">
   <meta property="og:description" content="Fast, accessible and thoughtful websites and web apps.">
   <meta property="og:type" content="website">
 
@@ -34,10 +34,28 @@
        ========================================================= -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Kevin Broman — back to top">
+      <a class="brand" href="#top" aria-label="Kevin Broman, back to top">
         <!-- ✏️ REPLACE: initials + your name/handle -->
-        <span class="brand-mark" aria-hidden="true">KB</span>
-        <span class="brand-name">kevin<span class="brand-dot">.</span>dev</span>
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+            <defs>
+              <radialGradient id="logo-glow" cx=".3" cy=".25" r=".9">
+                <stop offset="0" stop-color="#34d399" stop-opacity=".46"/>
+                <stop offset=".55" stop-color="#5eead4" stop-opacity=".14"/>
+                <stop offset="1" stop-color="#06100f" stop-opacity="0"/>
+              </radialGradient>
+              <pattern id="logo-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+                <rect width="4" height="2" fill="#000" fill-opacity=".22"/>
+              </pattern>
+            </defs>
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="#07110f"/>
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#logo-glow)"/>
+            <rect x="2.9" y="2.9" width="58.2" height="58.2" rx="15.2" fill="none" stroke="#6ee7b7" stroke-opacity=".32" stroke-width="1.6"/>
+            <text x="32" y="39" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Courier New', monospace" font-weight="700" font-size="26" letter-spacing="-1.5" fill="#5eead4">[<tspan dy="1.5">KB</tspan><tspan dy="-1.5">]</tspan></text>
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#logo-scan)"/>
+          </svg>
+        </span>
+        <span class="brand-name">Kevin Broman</span>
       </a>
 
       <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">
@@ -74,9 +92,8 @@
 
           <!-- ✏️ REPLACE: your name, role and one-line pitch -->
           <h1>
-            Hi, I'm Kevin — I build
-            <span class="gradient-text">thoughtful digital experiences</span>
-            for the web.
+            Hi, I'm Kevin. I build
+            <span class="gradient-text">clean, reliable websites</span>.
           </h1>
 
           <!-- ✏️ REPLACE: short intro paragraph -->
@@ -158,7 +175,7 @@
             <div class="project-body">
               <span class="project-kind">Client Work</span>
               <h3>Let's Talk Mental Health</h3>
-              <p>A complete website built from scratch for a licensed counseling practice — services, practitioner bio, a built-in contact form and embedded Google Maps. The layout is intentionally minimal and soothing — designed to feel calm, approachable and easy to navigate for anyone exploring counseling. Hosted on Cloudflare with a custom domain, professional email through Google Workspace, and basic search engine optimization so the practice is easy to find online.</p>
+              <p>A complete website built from scratch for a licensed counseling practice: services, practitioner bio, a built-in contact form and embedded Google Maps. The layout is intentionally minimal and soothing, designed to feel calm, approachable and easy to navigate for anyone exploring counseling. Hosted on Cloudflare with a custom domain, professional email through Google Workspace, and basic search engine optimization so the practice is easy to find online.</p>
               <ul class="tags" aria-label="Technologies used">
                 <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Cloudflare</li><li>Google Workspace</li>
               </ul>
@@ -224,7 +241,7 @@
             <!-- ✏️ REPLACE: your bio (2 short paragraphs work best) -->
             <p class="bio">
               I'm a self-taught developer born and raised in the Midwest. I got
-              into programming by making a game with a group of friends — we
+              into programming by making a game with a group of friends. We
               formed a small indie studio, where I led programming and taught
               myself Unity and C# <span class="aside">(back in the pre-AI days)</span>. We shipped a playable demo together, and that
               experience gave me a strong foundation in programming. From there
@@ -279,15 +296,15 @@
             <h3 class="about-subtitle">Experience</h3>
             <ol class="timeline">
               <li>
-                <time datetime="2024">2024 — Present</time>
+                <time datetime="2024">2024 – Present</time>
                 <h4>Freelance Web Development</h4>
-                <p>Building websites for clients while expanding my skills through self-directed projects — Odin Project graduate.</p>
+                <p>Building websites for clients while expanding my skills through self-directed projects. Odin Project graduate.</p>
                 <ul class="tags" aria-label="Technologies used">
                   <li>HTML</li><li>CSS</li><li>JavaScript</li>
                 </ul>
               </li>
               <li>
-                <time datetime="2019">2019 — 2024</time>
+                <time datetime="2019">2019 – 2024</time>
                 <h4>Self-Taught Unity programmer</h4>
                 <p>Lead programmer on an indie development team.</p>
                 <ul class="tags" aria-label="Technologies used">

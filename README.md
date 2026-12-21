@@ -10,9 +10,11 @@ homepage/
 ├── styles.css              ← All styling (colours, layout, animations)
 ├── script.js               ← Small interactions (mobile menu, copy email, scroll effects)
 ├── assets/
-│   ├── favicon.svg         ← Browser tab icon
+│   ├── favicon.svg         ← Browser tab icon (single K in matching CRT style)
+│   ├── logo-11d.svg        ← Alternate blue/teal logo (saved for later)
 │   ├── avatar.svg          ← Placeholder portrait (swap for your photo)
-│   └── project-*.svg       ← 6 placeholder project thumbnails
+│   ├── project-lets-talk.svg ← Let's Talk Mental Health thumbnail
+│   └── project-or-usage.svg  ← OR Usage Tracker thumbnail
 ├── .nojekyll               ← Tells GitHub Pages to serve files as-is
 └── README.md
 ```
@@ -21,7 +23,7 @@ homepage/
 
 You don't need anything installed — just **double-click `index.html`** to open it in a browser.
 
-For a more accurate preview (and to test the "Copy email" button), run a tiny local server from inside the `portfolio` folder:
+For a more accurate preview (and to test the "Copy email" button), run a tiny local server from inside the `homepage` folder:
 
 ```bash
 python3 -m http.server 8000
@@ -39,9 +41,8 @@ Everything you need to change is marked in `index.html` with comment blocks like
 
 Search `index.html` for `REPLACE` to find them all. Here's the checklist:
 
-- [ ] **Name & title** — `<title>`, the hero `<h1>`, the logo (`KB` / `kevin.dev`), the footer, and the `developer.js` code card.
+- [ ] **Name & title** — `<title>`, the hero `<h1>`, the logo (`[KB]` / Kevin Broman), the footer, and the `developer.js` code card.
 - [ ] **Hero intro** — your availability badge, intro paragraph and social links (GitHub, email).
-- [ ] **Stats** — years of experience, projects shipped, happy clients (edit or delete the block).
 - [ ] **Projects** — each `<article class="project-card">` has a title, category label, description, tech tags and a link. To add a project, copy one card block and paste it below the last one. To remove one, delete its block.
   - Replace the thumbnail `<img src="assets/project-....svg">` with a screenshot of your real project (e.g. `assets/my-project.png`), keeping `alt` text descriptive.
 - [ ] **About** — your bio paragraphs, skills chips, experience timeline and location badge.
@@ -50,6 +51,12 @@ Search `index.html` for `REPLACE` to find them all. Here's the checklist:
 - [ ] **Social preview** — update the `og:title` / `og:description` metadata in `<head>`.
 
 Tip: keep the page's colour palette consistent by editing the CSS variables at the top of `styles.css` (`--accent`, `--accent-2`, etc.).
+
+**Alternate logo:** the blue/teal version of the header logo is saved at `assets/logo-11d.svg`. To switch to it later, replace the `<svg class="logo-mark">...</svg>` inside `<span class="brand-mark">` in `index.html` with:
+
+```html
+<img src="assets/logo-11d.svg" alt="" width="34" height="34">
+```
 
 ## Put it online for free with GitHub Pages
 
