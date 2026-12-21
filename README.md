@@ -8,7 +8,7 @@ A sleek, dark-themed portfolio built with **plain HTML, CSS and JavaScript** —
 homepage/
 ├── index.html              ← All page content (hero, projects, about, contact)
 ├── styles.css              ← All styling (colours, layout, animations)
-├── script.js               ← Small interactions (mobile menu, filters, copy email)
+├── script.js               ← Small interactions (mobile menu, copy email, scroll effects)
 ├── assets/
 │   ├── favicon.svg         ← Browser tab icon
 │   ├── avatar.svg          ← Placeholder portrait (swap for your photo)
@@ -40,10 +40,9 @@ Everything you need to change is marked in `index.html` with comment blocks like
 Search `index.html` for `REPLACE` to find them all. Here's the checklist:
 
 - [ ] **Name & title** — `<title>`, the hero `<h1>`, the logo (`KB` / `kevin.dev`), the footer, and the `developer.js` code card.
-- [ ] **Hero intro** — your availability badge, intro paragraph and social links (GitHub, LinkedIn, email).
+- [ ] **Hero intro** — your availability badge, intro paragraph and social links (GitHub, email).
 - [ ] **Stats** — years of experience, projects shipped, happy clients (edit or delete the block).
-- [ ] **Projects** — each `<article class="project-card">` has a title, category, description, tech tags and two links. To add a project, copy one card block and paste it below the last one. To remove one, delete its block.
-  - `data-category` controls filtering: use `web-app`, `landing` or `client` (or add your own filter button in the `.filters` block).
+- [ ] **Projects** — each `<article class="project-card">` has a title, category label, description, tech tags and a link. To add a project, copy one card block and paste it below the last one. To remove one, delete its block.
   - Replace the thumbnail `<img src="assets/project-....svg">` with a screenshot of your real project (e.g. `assets/my-project.png`), keeping `alt` text descriptive.
 - [ ] **About** — your bio paragraphs, skills chips, experience timeline and location badge.
 - [ ] **Photo** — replace `assets/avatar.svg` in the `<img>` tag with your own photo (square images around 600×600 look best).
@@ -93,4 +92,4 @@ If you ever buy a domain (e.g. `kevinbroman.dev`), you can connect it in **Setti
 
 - **The site is fully responsive** — it adapts to phones, tablets and desktops.
 - **No dependencies to install** — only the two Google Fonts links in `<head>` (Inter + JetBrains Mono). Without internet it falls back to system fonts gracefully.
-- **Built-in extras** — mobile hamburger menu, project category filtering, scroll-reveal animations, active nav highlighting, copy-email button, and reduced-motion support for accessibility.
+- **Built-in extras** — mobile hamburger menu, scroll-reveal animations, active nav highlighting, copy-email button, and reduced-motion support for accessibility.

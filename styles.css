@@ -637,43 +637,7 @@ h1, h2, h3, h4, p, dl, dd {
   50%      { transform: translateY(-8px); }
 }
 
-/* ---------- 6. Stats strip ---------- */
-.stats {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin-top: clamp(48px, 7vw, 84px);
-  padding-top: 28px;
-  border-top: 1px solid var(--border);
-}
-
-.stat {
-  display: flex;
-  flex-direction: column-reverse;
-  gap: 4px;
-}
-
-.stat:not(:first-child) {
-  padding-left: clamp(16px, 3vw, 36px);
-  border-left: 1px solid var(--border);
-}
-
-.stat dd {
-  font-size: clamp(1.6rem, 3vw, 2.1rem);
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
-  background: var(--gradient);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-.stat dt {
-  color: var(--muted);
-  font-size: 0.84rem;
-}
-
-/* ---------- 7. Section headings & projects ---------- */
+/* ---------- 6. Section headings & projects ---------- */
 .section-head {
   display: flex;
   align-items: flex-end;
@@ -704,39 +668,9 @@ h1, h2, h3, h4, p, dl, dd {
   border-top: 1px solid var(--border);
 }
 
-.filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 28px;
-}
-
-.filter-btn {
-  padding: 8px 16px;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--surface-soft);
-  color: var(--muted);
-  font-size: 0.86rem;
-  font-weight: 500;
-  cursor: pointer;
-  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
-}
-
-.filter-btn:hover {
-  color: var(--text);
-  border-color: var(--border-strong);
-}
-
-.filter-btn[aria-pressed="true"] {
-  border-color: rgba(139, 92, 246, 0.55);
-  background: linear-gradient(135deg, rgba(139, 92, 246, 0.24), rgba(34, 211, 238, 0.12));
-  color: #e9e6ff;
-}
-
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 24px;
 }
 
@@ -906,16 +840,26 @@ h1, h2, h3, h4, p, dl, dd {
 
 .skills {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 16px;
   margin-top: 34px;
 }
 
 .skill-group {
+  grid-column: span 2;
   padding: 18px;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   background: rgba(255, 255, 255, 0.025);
+}
+
+/* With 5 groups, center the 4th and 5th cards on the second row */
+.skill-group:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.skill-group:nth-child(5) {
+  grid-column: 4 / span 2;
 }
 
 .skill-group h3 {
@@ -1125,7 +1069,18 @@ h1, h2, h3, h4, p, dl, dd {
   }
 
   .skills {
-    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skill-group,
+  .skill-group:nth-child(4),
+  .skill-group:nth-child(5) {
+    grid-column: auto;
+  }
+
+  /* Center a lone last card when there's an odd number of groups */
+  .skill-group:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 }
 
@@ -1201,17 +1156,12 @@ h1, h2, h3, h4, p, dl, dd {
     max-width: none;
   }
 
-  .stats {
-    gap: 12px;
+  .skills {
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .stat:not(:first-child) {
-    padding-left: 14px;
-  }
-
-  .stat dt {
-    font-size: 0.74rem;
-    line-height: 1.35;
+  .skill-group:last-child:nth-child(odd) {
+    grid-column: auto;
   }
 
   .float-pill-one {

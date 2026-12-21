@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Preview of the Let's Talk Mental Health website">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1a20"/>
+      <stop offset="1" stop-color="#12302d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".78" cy=".22" r=".7">
+      <stop offset="0" stop-color="#5eead4" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sun" cx=".4" cy=".35" r=".8">
+      <stop offset="0" stop-color="#fde4c8"/>
+      <stop offset="1" stop-color="#f2a58b"/>
+    </radialGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#86efac"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="cta" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#86efac"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+    <clipPath id="panel">
+      <rect x="476" y="112" width="234" height="302" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+
+  <!-- Browser frame -->
+  <rect x="56" y="52" width="688" height="396" rx="20" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".14"/>
+  <line x1="56" y1="96" x2="744" y2="96" stroke="#fff" stroke-opacity=".1"/>
+  <circle cx="84" cy="74" r="5" fill="#fb7185" fill-opacity=".8"/>
+  <circle cx="102" cy="74" r="5" fill="#fbbf24" fill-opacity=".8"/>
+  <circle cx="120" cy="74" r="5" fill="#4ade80" fill-opacity=".8"/>
+  <rect x="320" y="66" width="160" height="16" rx="8" fill="#fff" fill-opacity=".07"/>
+  <circle cx="338" cy="74" r="3" fill="#5eead4" fill-opacity=".7"/>
+  <rect x="348" y="71" width="104" height="6" rx="3" fill="#fff" fill-opacity=".28"/>
+
+  <!-- Left copy -->
+  <rect x="92" y="126" width="74" height="7" rx="3.5" fill="#86efac" fill-opacity=".85"/>
+  <text x="90" y="182" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="700" fill="#f2f7f5">Supporting You on</text>
+  <text x="90" y="220" font-family="Georgia, 'Times New Roman', serif" font-size="31" font-weight="700" fill="#86efac">Your Path to Wellness</text>
+  <rect x="92" y="246" width="252" height="7" rx="3.5" fill="#fff" fill-opacity=".22"/>
+  <rect x="92" y="262" width="214" height="7" rx="3.5" fill="#fff" fill-opacity=".14"/>
+  <rect x="92" y="278" width="236" height="7" rx="3.5" fill="#fff" fill-opacity=".14"/>
+  <rect x="92" y="314" width="136" height="40" rx="20" fill="url(#cta)"/>
+  <text x="160" y="339" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#06231d">Get Started</text>
+  <rect x="92" y="384" width="56" height="6" rx="3" fill="#fff" fill-opacity=".22"/>
+  <rect x="158" y="384" width="48" height="6" rx="3" fill="#fff" fill-opacity=".16"/>
+  <rect x="216" y="384" width="60" height="6" rx="3" fill="#fff" fill-opacity=".16"/>
+
+  <!-- Calm illustration panel -->
+  <rect x="476" y="112" width="234" height="302" rx="22" fill="#fff" fill-opacity=".035" stroke="#fff" stroke-opacity=".1"/>
+  <g clip-path="url(#panel)">
+    <circle cx="593" cy="214" r="78" fill="#fcd5b5" fill-opacity=".12"/>
+    <circle cx="593" cy="214" r="54" fill="url(#sun)"/>
+    <path d="M476 330 C 518 300, 558 332, 594 314 S 668 290, 710 320 V414 H476 Z" fill="#2dd4bf" fill-opacity=".22"/>
+    <path d="M476 360 C 528 332, 580 364, 630 342 S 690 346, 710 356 V414 H476 Z" fill="#86efac" fill-opacity=".2"/>
+    <path d="M593 352 C 574 334, 571 310, 593 292 C 615 310, 612 334, 593 352 Z" fill="url(#leaf)" fill-opacity=".92"/>
+    <path d="M593 356 C 567 354, 549 334, 548 312 C 574 316, 593 332, 593 356 Z" fill="#86efac" fill-opacity=".7"/>
+    <path d="M593 356 C 619 354, 637 334, 638 312 C 612 316, 593 332, 593 356 Z" fill="#5eead4" fill-opacity=".65"/>
+    <circle cx="521" cy="160" r="3" fill="#fde4c8" fill-opacity=".6"/>
+    <circle cx="666" cy="184" r="2.5" fill="#86efac" fill-opacity=".6"/>
+  </g>
+</svg>

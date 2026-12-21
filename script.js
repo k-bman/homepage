@@ -64,42 +64,7 @@ function initMobileNav() {
   });
 }
 
-/* ---------- 4. Project category filter ---------- */
-function initProjectFilter() {
-  const buttons = document.querySelectorAll(".filter-btn");
-  const cards = document.querySelectorAll(".project-card");
-  const status = document.getElementById("filter-status");
-  if (!buttons.length || !cards.length) return;
-
-  buttons.forEach((button) => {
-    button.addEventListener("click", () => {
-      const filter = button.dataset.filter;
-
-      // Mark the clicked button as pressed
-      buttons.forEach((btn) => {
-        btn.setAttribute("aria-pressed", String(btn === button));
-      });
-
-      let visibleCount = 0;
-      cards.forEach((card) => {
-        const matches = filter === "all" || card.dataset.category === filter;
-        card.hidden = !matches;
-        if (matches) visibleCount += 1;
-      });
-
-      // Announce the result to screen readers
-      if (status) {
-        const label = button.textContent.trim();
-        status.textContent =
-          filter === "all"
-            ? `Showing all ${visibleCount} projects`
-            : `Showing ${visibleCount} ${label} project${visibleCount === 1 ? "" : "s"}`;
-      }
-    });
-  });
-}
-
-/* ---------- 5. Reveal elements as they scroll into view ---------- */
+/* ---------- 4. Reveal elements as they scroll into view ---------- */
 function initScrollReveal() {
   const elements = document.querySelectorAll(".reveal");
   if (!elements.length) return;
@@ -126,7 +91,7 @@ function initScrollReveal() {
   elements.forEach((el) => observer.observe(el));
 }
 
-/* ---------- 6. Highlight the nav link of the section in view ---------- */
+/* ---------- 5. Highlight the nav link of the section in view ---------- */
 function initActiveNav() {
   const links = document.querySelectorAll('.site-nav a[href^="#"]');
   const sections = [...document.querySelectorAll("main section[id]")];
@@ -165,7 +130,7 @@ function initActiveNav() {
   );
 }
 
-/* ---------- 7. Copy email button ---------- */
+/* ---------- 6. Copy email button ---------- */
 function initCopyEmail() {
   const button = document.querySelector(".copy-btn");
   const status = document.querySelector(".copy-status");
@@ -242,7 +207,6 @@ document.addEventListener("DOMContentLoaded", () => {
   setCurrentYear();
   initHeaderScroll();
   initMobileNav();
-  initProjectFilter();
   initScrollReveal();
   initActiveNav();
   initCopyEmail();
