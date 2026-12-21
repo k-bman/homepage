@@ -906,7 +906,7 @@ h1, h2, h3, h4, p, dl, dd {
 
 .skills {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
   margin-top: 34px;
 }
@@ -959,11 +959,11 @@ h1, h2, h3, h4, p, dl, dd {
   border-left: 1px solid var(--border);
 }
 
-.timeline li {
+.timeline > li {
   position: relative;
 }
 
-.timeline li::before {
+.timeline > li::before {
   content: "";
   position: absolute;
   left: -28.5px;
@@ -992,6 +992,10 @@ h1, h2, h3, h4, p, dl, dd {
   color: var(--muted);
   font-size: 0.9rem;
   line-height: 1.65;
+}
+
+.timeline .tags {
+  margin-top: 10px;
 }
 
 /* ---------- 9. Contact ---------- */
