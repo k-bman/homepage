@@ -5,20 +5,20 @@
       <stop offset="1" stop-color="#11223b"/>
     </linearGradient>
     <radialGradient id="glow" cx=".16" cy=".14" r=".72">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity=".28"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="quota" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#34d399"/>
-      <stop offset="1" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
     </linearGradient>
     <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#60a5fa"/>
-      <stop offset="1" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
     </linearGradient>
     <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity=".3"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
@@ -44,7 +44,7 @@
   <text x="696" y="131" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#86efac">750 remaining</text>
   <rect x="104" y="142" width="592" height="14" rx="7" fill="#fff" fill-opacity=".07"/>
   <rect x="104" y="142" width="150" height="14" rx="7" fill="url(#quota)"/>
-  <circle cx="254" cy="149" r="9" fill="#0d1626" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="254" cy="149" r="9" fill="#0d1626" stroke="#2dd4bf" stroke-width="3"/>
 
   <!-- Stat cards -->
   <rect x="104" y="180" width="186" height="86" rx="14" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".08"/>
@@ -62,18 +62,18 @@
   <!-- Usage chart -->
   <rect x="104" y="284" width="592" height="140" rx="16" fill="#fff" fill-opacity=".03" stroke="#fff" stroke-opacity=".08"/>
   <text x="122" y="308" font-family="Inter, Arial, sans-serif" font-size="11" fill="#94a3b8">Daily usage</text>
-  <rect x="604" y="296" width="74" height="18" rx="9" fill="#22d3ee" fill-opacity=".14"/>
-  <circle cx="640" cy="305" r="3" fill="#22d3ee"/>
+  <rect x="604" y="296" width="74" height="18" rx="9" fill="#2dd4bf" fill-opacity=".14"/>
+  <circle cx="640" cy="305" r="3" fill="#2dd4bf"/>
   <line x1="122" y1="344" x2="680" y2="344" stroke="#fff" stroke-opacity=".06"/>
   <line x1="122" y1="370" x2="680" y2="370" stroke="#fff" stroke-opacity=".06"/>
   <line x1="122" y1="396" x2="680" y2="396" stroke="#fff" stroke-opacity=".06"/>
   <path d="M122 396 C 156 386, 184 398, 218 382 S 282 356, 320 368 S 384 342, 424 350 S 490 326, 534 334 S 606 312, 680 322 V404 H122 Z" fill="url(#area)"/>
   <path d="M122 396 C 156 386, 184 398, 218 382 S 282 356, 320 368 S 384 342, 424 350 S 490 326, 534 334 S 606 312, 680 322" fill="none" stroke="url(#line)" stroke-width="3.5" stroke-linecap="round"/>
-  <circle cx="424" cy="350" r="5.5" fill="#0d1626" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="424" cy="350" r="5.5" fill="#0d1626" stroke="#2dd4bf" stroke-width="3"/>
   <circle cx="534" cy="334" r="5.5" fill="#0d1626" stroke="#60a5fa" stroke-width="3"/>
 
   <!-- Tray chip -->
-  <rect x="38" y="402" width="220" height="56" rx="16" fill="#0e1a2d" stroke="#22d3ee" stroke-opacity=".4"/>
+  <rect x="38" y="402" width="220" height="56" rx="16" fill="#0e1a2d" stroke="#2dd4bf" stroke-opacity=".4"/>
   <circle cx="68" cy="430" r="15" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="4"/>
   <circle cx="68" cy="430" r="15" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round" stroke-dasharray="70 24" transform="rotate(-90 68 430)"/>
   <text x="94" y="427" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">750 free requests</text>
