@@ -838,6 +838,11 @@ h1, h2, h3, h4, p, dl, dd {
   line-height: 1.8;
 }
 
+.about-content .bio .aside {
+  color: var(--muted);
+  font-style: italic;
+}
+
 .skills {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
