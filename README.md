@@ -5,7 +5,7 @@ A sleek, dark-themed portfolio built with **plain HTML, CSS and JavaScript** —
 ## What's inside
 
 ```
-my-website/
+homepage/
 ├── index.html              ← All page content (hero, projects, about, contact)
 ├── styles.css              ← All styling (colours, layout, animations)
 ├── script.js               ← Small interactions (mobile menu, filters, copy email)
@@ -74,7 +74,7 @@ That's it — every time you commit new files to `main`, GitHub automatically re
 ### Optional: push with git from the terminal
 
 ```bash
-cd ~/Documents/Projects/my-website
+cd ~/Documents/Projects/homepage
 git init
 git add .
 git commit -m "Initial portfolio"
