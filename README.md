@@ -12,7 +12,8 @@ homepage/
 ├── assets/
 │   ├── favicon.svg         ← Browser tab icon (single K in matching CRT style)
 │   ├── logo-11d.svg        ← Alternate blue/teal logo (saved for later)
-│   ├── avatar.svg          ← Placeholder portrait (swap for your photo)
+│   ├── portrait.jpg        ← Your profile photo
+│   ├── avatar.svg          ← Unused placeholder portrait (kept in case you want it back)
 │   ├── project-lets-talk.svg ← Let's Talk Mental Health thumbnail
 │   └── project-or-usage.svg  ← OR Usage Tracker thumbnail
 ├── .nojekyll               ← Tells GitHub Pages to serve files as-is
@@ -46,7 +47,7 @@ Search `index.html` for `REPLACE` to find them all. Here's the checklist:
 - [ ] **Projects** — each `<article class="project-card">` has a title, category label, description, tech tags and a link. To add a project, copy one card block and paste it below the last one. To remove one, delete its block.
   - Replace the thumbnail `<img src="assets/project-....svg">` with a screenshot of your real project (e.g. `assets/my-project.png`), keeping `alt` text descriptive.
 - [ ] **About** — your bio paragraphs, skills chips, experience timeline and location badge.
-- [ ] **Photo** — replace `assets/avatar.svg` in the `<img>` tag with your own photo (square images around 600×600 look best).
+- [x] **Photo** — uses `assets/portrait.jpg` (square images around 600×600 look best).
 - [ ] **Contact** — your email address appears in **two** places: the `mailto:` link and the copy button's `data-email` attribute.
 - [ ] **Social preview** — update the `og:title` / `og:description` metadata in `<head>`.
 
