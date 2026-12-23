@@ -596,50 +596,6 @@ h1, h2, h3, h4, p, dl, dd {
 .tok-string   { color: #86efac; }
 .tok-boolean  { color: #fbbf24; }
 
-.float-pill {
-  position: absolute;
-  padding: 7px 12px;
-  border: 1px solid var(--border-strong);
-  border-radius: 10px;
-  background: rgba(15, 20, 31, 0.92);
-  backdrop-filter: blur(8px);
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  color: #dbe3f4;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
-  pointer-events: none;
-  animation: float 6s ease-in-out infinite;
-}
-
-.float-pill-one {
-  top: -18px;
-  right: 18px;
-  color: #fca5a5;
-  border-color: rgba(248, 113, 113, 0.35);
-  animation-delay: 0s;
-}
-
-.float-pill-two {
-  bottom: 34px;
-  left: -22px;
-  color: #7dd3fc;
-  border-color: rgba(56, 189, 248, 0.35);
-  animation-delay: 1.6s;
-}
-
-.float-pill-three {
-  bottom: -16px;
-  right: 48px;
-  color: #fde68a;
-  border-color: rgba(251, 191, 36, 0.35);
-  animation-delay: 3s;
-}
-
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50%      { transform: translateY(-8px); }
-}
-
 /* ---------- 6. Section headings & projects ---------- */
 .section-head {
   display: flex;
@@ -1135,10 +1091,6 @@ h1, h2, h3, h4, p, dl, dd {
     margin: 4px 0 0;
     text-align: center;
   }
-
-  .float-pill-two {
-    left: -6px;
-  }
 }
 
 @media (max-width: 560px) {
@@ -1170,10 +1122,6 @@ h1, h2, h3, h4, p, dl, dd {
 
   .skill-group:last-child:nth-child(odd) {
     grid-column: auto;
-  }
-
-  .float-pill-one {
-    right: 6px;
   }
 
   .contact-actions .btn {
