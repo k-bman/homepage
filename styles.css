@@ -7,19 +7,17 @@
      3. Reusable utilities (container, buttons, badges)
      4. Header & navigation
      5. Hero
-     6. Stats strip
-     7. Section headings & projects
-     8. About & skills
-     9. Contact
-    10. Footer
-    11. Scroll reveal & motion
-    12. Responsive tweaks
+     6. Section headings & projects
+     7. About & skills
+     8. Contact
+     9. Footer
+    10. Scroll reveal & motion
+    11. Responsive tweaks
    ========================================================= */
 
 /* ---------- 1. Design tokens ---------- */
 :root {
   --bg: #070a0f;
-  --bg-elevated: #0d1119;
   --surface: #111621;
   --surface-soft: rgba(255, 255, 255, 0.03);
 
@@ -41,7 +39,6 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
 
-  --radius-sm: 10px;
   --radius-md: 16px;
   --radius-lg: 22px;
 
@@ -75,9 +72,9 @@ body {
   background-image:
     radial-gradient(900px circle at 85% 10%, rgba(59, 130, 246, 0.08), transparent 60%),
     radial-gradient(700px circle at 10% 60%, rgba(45, 212, 191, 0.05), transparent 60%);
-  background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  overflow-x: clip;
 }
 
 img,
@@ -120,6 +117,11 @@ h1, h2, h3, h4, p, dl, dd {
   outline: 2px solid var(--accent-2);
   outline-offset: 3px;
   border-radius: 6px;
+}
+
+/* Programmatic focus targets (skip link, section navigation) need no box */
+[tabindex="-1"]:focus {
+  outline: none;
 }
 
 [hidden] {
@@ -256,13 +258,22 @@ h1, h2, h3, h4, p, dl, dd {
 }
 
 .status-dot {
+  position: relative;
   width: 8px;
   height: 8px;
   border-radius: 50%;
   background: var(--success);
-  box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.55);
-  animation: pulse 2.4s ease-out infinite;
   flex-shrink: 0;
+}
+
+.status-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: rgba(52, 211, 153, 0.55);
+  animation: pulse 2.4s ease-out infinite;
+  pointer-events: none;
 }
 
 .status-dot-small {
@@ -271,9 +282,9 @@ h1, h2, h3, h4, p, dl, dd {
 }
 
 @keyframes pulse {
-  0%   { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.55); }
-  70%  { box-shadow: 0 0 0 8px rgba(52, 211, 153, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
+  0%   { transform: scale(1); opacity: 0.55; }
+  70%  { transform: scale(3); opacity: 0; }
+  100% { transform: scale(3); opacity: 0; }
 }
 
 /* ---------- 4. Header & navigation ---------- */
@@ -331,10 +342,6 @@ h1, h2, h3, h4, p, dl, dd {
   font-size: 1.02rem;
 }
 
-.brand-dot {
-  color: var(--accent-2);
-}
-
 .site-nav ul {
   display: flex;
   align-items: center;
@@ -384,8 +391,8 @@ h1, h2, h3, h4, p, dl, dd {
   display: none;
   align-items: center;
   justify-content: center;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   border: 1px solid var(--border);
   border-radius: 12px;
@@ -504,8 +511,8 @@ h1, h2, h3, h4, p, dl, dd {
 .hero-socials a {
   display: grid;
   place-items: center;
-  width: 38px;
-  height: 38px;
+  width: 44px;
+  height: 44px;
   border: 1px solid var(--border);
   border-radius: 11px;
   background: var(--surface-soft);
@@ -529,12 +536,12 @@ h1, h2, h3, h4, p, dl, dd {
 .hero-visual::before {
   content: "";
   position: absolute;
-  inset: 8% 4%;
+  inset: 0;
   z-index: -1;
-  border-radius: 40px;
-  background: linear-gradient(135deg, rgba(59, 130, 246, 0.45), rgba(45, 212, 191, 0.3));
-  filter: blur(60px);
-  opacity: 0.55;
+  background:
+    radial-gradient(60% 60% at 35% 40%, rgba(59, 130, 246, 0.28), transparent 70%),
+    radial-gradient(55% 55% at 70% 65%, rgba(45, 212, 191, 0.2), transparent 70%);
+  pointer-events: none;
 }
 
 .code-card {
@@ -548,8 +555,10 @@ h1, h2, h3, h4, p, dl, dd {
   transition: transform 0.4s ease;
 }
 
-.hero-visual:hover .code-card {
-  transform: rotate(0deg) translateY(-4px);
+@media (hover: hover) {
+  .hero-visual:hover .code-card {
+    transform: rotate(0deg) translateY(-4px);
+  }
 }
 
 .code-card-bar {
@@ -589,7 +598,7 @@ h1, h2, h3, h4, p, dl, dd {
   tab-size: 2;
 }
 
-.tok-comment  { color: #64748b; font-style: italic; }
+.tok-comment  { color: #74839b; font-style: italic; }
 .tok-keyword  { color: #93c5fd; }
 .tok-variable { color: #7dd3fc; }
 .tok-prop     { color: #e2e8f0; }
@@ -643,10 +652,13 @@ h1, h2, h3, h4, p, dl, dd {
   transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
 }
 
-.project-card:hover {
-  transform: translateY(-5px);
-  border-color: rgba(59, 130, 246, 0.5);
-  box-shadow: var(--shadow-card), 0 0 0 1px rgba(59, 130, 246, 0.15);
+@media (hover: hover) {
+  .project-card:hover,
+  .project-card:focus-within {
+    transform: translateY(-5px);
+    border-color: rgba(59, 130, 246, 0.5);
+    box-shadow: var(--shadow-card), 0 0 0 1px rgba(59, 130, 246, 0.15);
+  }
 }
 
 .project-thumb {
@@ -663,8 +675,11 @@ h1, h2, h3, h4, p, dl, dd {
   transition: transform 0.5s ease;
 }
 
-.project-card:hover .project-thumb img {
-  transform: scale(1.04);
+@media (hover: hover) {
+  .project-card:hover .project-thumb img,
+  .project-card:focus-within .project-thumb img {
+    transform: scale(1.04);
+  }
 }
 
 .project-body {
@@ -724,18 +739,28 @@ h1, h2, h3, h4, p, dl, dd {
   display: inline-flex;
   align-items: center;
   gap: 5px;
+  min-height: 24px;
+  padding-block: 2px;
   font-size: 0.86rem;
   font-weight: 600;
   color: #bfdbfe;
-  transition: color 0.2s ease, gap 0.2s ease;
+  transition: color 0.2s ease;
+}
+
+.project-links a svg {
+  transition: transform 0.2s ease;
 }
 
 .project-links a:hover {
   color: #fff;
-  gap: 8px;
 }
 
-/* ---------- 8. About & skills ---------- */
+.project-links a:hover svg,
+.project-links a:focus-visible svg {
+  transform: translateX(3px);
+}
+
+/* ---------- 7. About & skills ---------- */
 .about {
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
@@ -767,6 +792,10 @@ h1, h2, h3, h4, p, dl, dd {
   aspect-ratio: 1;
   border-radius: 23px;
   background: #0d1119;
+}
+
+.avatar-inner picture {
+  display: contents;
 }
 
 .avatar-inner img {
@@ -803,27 +832,20 @@ h1, h2, h3, h4, p, dl, dd {
 }
 
 .skills {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 16px;
   margin-top: 34px;
 }
 
 .skill-group {
-  grid-column: span 2;
+  flex: 0 1 calc((100% - 32px) / 3);
+  min-width: 0;
   padding: 18px;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   background: rgba(255, 255, 255, 0.025);
-}
-
-/* With 5 groups, center the 4th and 5th cards on the second row */
-.skill-group:nth-child(4) {
-  grid-column: 2 / span 2;
-}
-
-.skill-group:nth-child(5) {
-  grid-column: 4 / span 2;
 }
 
 .skill-group h3 {
@@ -883,7 +905,7 @@ h1, h2, h3, h4, p, dl, dd {
   box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.16);
 }
 
-.timeline time {
+.timeline-date {
   font-family: var(--font-mono);
   font-size: 0.74rem;
   letter-spacing: 0.06em;
@@ -906,7 +928,7 @@ h1, h2, h3, h4, p, dl, dd {
   margin-top: 10px;
 }
 
-/* ---------- 9. Contact ---------- */
+/* ---------- 8. Contact ---------- */
 .contact {
   padding-top: clamp(64px, 8vw, 96px);
 }
@@ -959,7 +981,13 @@ h1, h2, h3, h4, p, dl, dd {
   color: #fca5a5;
 }
 
-/* ---------- 10. Footer ---------- */
+.copy-btn.is-copied {
+  border-color: rgba(52, 211, 153, 0.55);
+  background: rgba(52, 211, 153, 0.12);
+  color: #86efac;
+}
+
+/* ---------- 9. Footer ---------- */
 .site-footer {
   padding-block: 28px;
   border-top: 1px solid var(--border);
@@ -981,11 +1009,17 @@ h1, h2, h3, h4, p, dl, dd {
   gap: 20px;
 }
 
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
+
 .footer-links a:hover {
   color: var(--text);
 }
 
-/* ---------- 11. Scroll reveal & motion ---------- */
+/* ---------- 10. Scroll reveal & motion ---------- */
 /* Uses `translate` so card hover `transform` can still work independently. */
 .js .reveal {
   opacity: 0;
@@ -998,7 +1032,13 @@ h1, h2, h3, h4, p, dl, dd {
   translate: 0 0;
 }
 
-/* ---------- 12. Responsive tweaks ---------- */
+/* Failsafe: show content if script.js fails before reveal setup runs */
+.reveal-failsafe .reveal {
+  opacity: 1;
+  translate: none;
+}
+
+/* ---------- 11. Responsive tweaks ---------- */
 @media (max-width: 960px) {
   .hero-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -1032,19 +1072,8 @@ h1, h2, h3, h4, p, dl, dd {
     margin-top: 0;
   }
 
-  .skills {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .skill-group,
-  .skill-group:nth-child(4),
-  .skill-group:nth-child(5) {
-    grid-column: auto;
-  }
-
-  /* Center a lone last card when there's an odd number of groups */
-  .skill-group:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
+  .skill-group {
+    flex-basis: calc((100% - 16px) / 2);
   }
 }
 
@@ -1066,13 +1095,14 @@ h1, h2, h3, h4, p, dl, dd {
     opacity: 0;
     visibility: hidden;
     translate: 0 -8px;
-    transition: opacity 0.2s ease, translate 0.2s ease, visibility 0.2s ease;
+    transition: opacity 0.2s ease, translate 0.2s ease, visibility 0s linear 0.2s;
   }
 
   .site-header.nav-open .site-nav {
     opacity: 1;
     visibility: visible;
     translate: 0 0;
+    transition: opacity 0.2s ease, translate 0.2s ease, visibility 0s;
   }
 
   .site-nav ul {
@@ -1116,12 +1146,8 @@ h1, h2, h3, h4, p, dl, dd {
     max-width: none;
   }
 
-  .skills {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .skill-group:last-child:nth-child(odd) {
-    grid-column: auto;
+  .skill-group {
+    flex-basis: 100%;
   }
 
   .contact-actions .btn {

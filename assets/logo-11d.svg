@@ -1,22 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Alternate KB logo (blue/teal monospace terminal)">
   <defs>
     <linearGradient id="logo-11d-g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#60a5fa"/>
-      <stop offset=".5" stop-color="#3b82f6"/>
-      <stop offset="1" stop-color="#2dd4bf"/>
+      <stop offset="0" stop-color="#60a5fa" />
+      <stop offset=".5" stop-color="#3b82f6" />
+      <stop offset="1" stop-color="#2dd4bf" />
     </linearGradient>
     <radialGradient id="logo-11d-glow" cx=".3" cy=".25" r=".9">
-      <stop offset="0" stop-color="#3b82f6" stop-opacity=".46"/>
-      <stop offset=".55" stop-color="#2dd4bf" stop-opacity=".14"/>
-      <stop offset="1" stop-color="#06100f" stop-opacity="0"/>
+      <stop offset="0" stop-color="#3b82f6" stop-opacity=".46" />
+      <stop offset=".55" stop-color="#2dd4bf" stop-opacity=".14" />
+      <stop offset="1" stop-color="#06100f" stop-opacity="0" />
     </radialGradient>
     <pattern id="logo-11d-scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="2" fill="#000" fill-opacity=".22"/>
+      <rect width="4" height="2" fill="#000" fill-opacity=".22" />
     </pattern>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="#07110f"/>
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#logo-11d-glow)"/>
-  <rect x="2.9" y="2.9" width="58.2" height="58.2" rx="15.2" fill="none" stroke="#93c5fd" stroke-opacity=".32" stroke-width="1.6"/>
-  <text x="32" y="39" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Liberation Mono', 'Courier New', monospace" font-weight="700" font-size="26" letter-spacing="-1.5" fill="url(#logo-11d-g)">[<tspan dy="1.5">KB</tspan><tspan dy="-1.5">]</tspan></text>
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#logo-11d-scan)"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#07110f" />
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#logo-11d-glow)" />
+  <rect x="2.9" y="2.9" width="58.2" height="58.2" rx="15.2" fill="none" stroke="#93c5fd" stroke-opacity=".32" stroke-width="1.6" />
+  <g transform="translate(3.04492 39) scale(0.012695312 -0.012695312)" fill="url(#logo-11d-g)">
+    <path d="M373 -425L373 1484L975 1484L975 1294L639 1294L639 -234L975 -234L975 -425ZM1992 -118L1669 439L1542 297L1542 -118L1247 -118L1247 1231L1542 1231L1542 632L1978 1231L2321 1231L1861 652L2340 -118ZM3408 267Q3408 86 3284 -16Q3160 -118 2941 -118L2359 -118L2359 1231L2884 1231Q3102 1231 3214 1143Q3327 1056 3327 892Q3327 777 3261 698Q3195 620 3058 591Q3229 573 3318 489Q3408 405 3408 267ZM3030 852Q3030 1012 2863 1012L2654 1012L2654 693L2865 693Q3030 693 3030 852ZM3111 292Q3111 380 3058 427Q3005 475 2904 475L2654 475L2654 101L2911 101Q3111 101 3111 292ZM3587 -425L3587 -234L3923 -234L3923 1294L3587 1294L3587 1484L4189 1484L4189 -425Z" />
+  </g>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#logo-11d-scan)" />
 </svg>

@@ -1,81 +1,260 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Preview of the OR Usage Tracker desktop app dashboard">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 500" role="img" aria-label="Preview of the OR Usage Tracker desktop app dashboard">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#080f1c"/>
-      <stop offset="1" stop-color="#11223b"/>
+      <stop offset="0" stop-color="#080f1c" />
+      <stop offset="1" stop-color="#11223b" />
     </linearGradient>
     <radialGradient id="glow" cx=".16" cy=".14" r=".72">
-      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".28"/>
-      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".28" />
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="quota" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#34d399"/>
-      <stop offset="1" stop-color="#2dd4bf"/>
+      <stop offset="0" stop-color="#34d399" />
+      <stop offset="1" stop-color="#2dd4bf" />
     </linearGradient>
     <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#60a5fa"/>
-      <stop offset="1" stop-color="#2dd4bf"/>
+      <stop offset="0" stop-color="#60a5fa" />
+      <stop offset="1" stop-color="#2dd4bf" />
     </linearGradient>
     <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".3"/>
-      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".3" />
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0" />
     </linearGradient>
+    <path id="pou-g375" d="M150 0L150 1490L707 1490Q878 1490 995 1426Q1112 1362 1172 1250Q1232 1139 1232 997Q1232 854 1172 742Q1111 631 993 568Q875 504 703 504L417 504L417 0ZM417 724L668 724Q819 724 889 801Q959 878 959 997Q959 1116 889 1191Q819 1266 666 1266L417 1266Z" />
+    <path id="pou-g998" d="M127 -399L188 -196L219 -204Q307 -228 366 -200Q425 -171 445 -75L461 -4L39 1118L317 1118L521 510Q545 437 563 364Q581 292 597 219Q616 293 636 366Q655 438 680 510L891 1118L1166 1118L686 -144Q635 -278 544 -352Q453 -426 301 -426Q246 -426 200 -418Q153 -410 127 -399Z" />
+    <path id="pou-g889" d="M655 1118L655 914L439 914L439 315Q439 254 464 226Q490 197 550 197Q568 197 597 202Q626 206 645 210L686 9Q643 -4 598 -10Q553 -15 512 -15Q351 -15 265 65Q179 145 179 293L179 914L20 914L20 1118L179 1118L179 1384L439 1384L439 1118Z" />
+    <path id="pou-g670" d="M398 655L398 0L138 0L138 1490L394 1490L394 911Q496 1132 733 1132Q906 1132 1011 1022Q1116 912 1116 711L1116 0L855 0L855 671Q855 783 797 847Q739 911 637 911Q533 911 466 844Q398 777 398 655Z" />
+    <path id="pou-g790" d="M623 -23Q460 -23 340 50Q220 122 154 252Q89 381 89 553Q89 727 154 858Q220 988 340 1060Q460 1132 623 1132Q786 1132 906 1060Q1026 988 1092 858Q1158 727 1158 553Q1158 381 1092 252Q1026 122 906 50Q786 -23 623 -23ZM623 188Q714 188 774 237Q834 286 864 369Q894 452 894 554Q894 657 864 740Q834 823 774 872Q714 921 623 921Q533 921 473 872Q413 823 384 740Q354 657 354 554Q354 452 384 369Q413 286 473 237Q533 188 623 188Z" />
+    <path id="pou-g773" d="M398 655L398 0L138 0L138 1118L384 1118L387 895Q487 1132 733 1132Q906 1132 1010 1022Q1115 912 1115 711L1115 0L855 0L855 671Q855 783 797 847Q739 911 637 911Q533 911 466 844Q398 777 398 655Z" />
+    <path id="pou-g1509" d="M326 547Q259 547 212 593Q166 639 166 707Q166 774 212 820Q259 866 326 866Q394 866 440 820Q487 774 487 707Q487 639 440 593Q394 547 326 547Z" />
+    <path id="pou-g382" d="M788 -20Q592 -20 438 71Q283 162 193 333Q103 504 103 744Q103 985 193 1156Q283 1328 438 1419Q592 1510 788 1510Q983 1510 1138 1419Q1292 1328 1382 1156Q1471 985 1471 744Q1471 542 1406 388Q1341 234 1229 137L1436 -129L1180 -129L1055 30Q932 -20 788 -20ZM704 497L944 497L1069 335Q1132 401 1167 504Q1202 607 1202 744Q1202 1000 1086 1136Q970 1271 788 1271Q605 1271 488 1136Q371 1000 371 744Q371 490 488 354Q605 219 788 219Q849 219 903 235Z" />
+    <path id="pou-g1349" d="M671 -20Q564 -20 463 16Q362 53 280 136Q199 219 151 358Q103 497 103 702Q103 957 174 1138Q246 1318 377 1414Q508 1510 687 1510Q826 1510 934 1455Q1042 1400 1110 1305Q1177 1210 1193 1089L931 1089Q910 1174 847 1226Q784 1279 687 1279Q531 1279 447 1144Q363 1009 363 772L374 772Q428 869 526 924Q625 978 745 978Q876 978 980 916Q1085 853 1146 743Q1207 633 1207 492Q1207 345 1140 230Q1073 114 952 47Q832 -20 671 -20ZM670 197Q749 197 812 236Q875 274 912 340Q948 405 948 487Q948 567 912 632Q877 697 814 735Q752 773 673 773Q594 773 530 734Q467 694 430 628Q393 563 393 486Q393 407 429 342Q465 276 528 236Q590 197 670 197Z" />
+    <path id="pou-g321" d="M788 -20Q592 -20 438 71Q283 162 193 333Q103 504 103 744Q103 985 193 1156Q283 1328 438 1419Q592 1510 788 1510Q983 1510 1138 1419Q1292 1328 1382 1156Q1471 985 1471 744Q1471 503 1382 332Q1292 162 1138 71Q983 -20 788 -20ZM788 219Q970 219 1086 354Q1202 489 1202 744Q1202 1000 1086 1136Q970 1271 788 1271Q605 1271 488 1136Q371 1000 371 744Q371 490 488 354Q605 219 788 219Z" />
+    <path id="pou-g384" d="M150 0L150 1490L707 1490Q964 1490 1098 1358Q1232 1226 1232 1013Q1232 862 1164 753Q1096 644 964 592L1287 0L988 0L695 547L417 547L417 0ZM417 768L668 768Q819 768 889 832Q959 895 959 1013Q959 1133 889 1200Q819 1266 666 1266L417 1266Z" />
+    <path id="pou-g424" d="M754 -22Q572 -22 436 46Q300 115 225 236Q150 358 150 517L150 1490L417 1490L417 539Q417 399 508 308Q600 217 754 217Q908 217 1000 308Q1091 399 1091 539L1091 1490L1358 1490L1358 517Q1358 358 1282 236Q1207 115 1071 46Q935 -22 754 -22Z" />
+    <path id="pou-g871" d="M561 -23Q368 -23 242 60Q117 142 88 294L331 340Q375 176 566 176Q662 176 718 214Q775 253 775 310Q775 405 624 438L433 479Q119 547 119 792Q119 896 176 972Q233 1048 334 1090Q436 1132 570 1132Q760 1132 870 1053Q981 974 1015 844L783 798Q763 856 713 897Q663 938 573 938Q491 938 435 902Q379 865 379 808Q379 759 416 728Q452 696 538 677L728 637Q1041 570 1041 335Q1041 229 980 148Q919 68 810 22Q702 -23 561 -23Z" />
+    <path id="pou-g507" d="M450 -23Q344 -23 259 16Q174 54 125 129Q76 204 76 314Q76 440 138 510Q199 579 296 610Q394 642 502 653Q648 669 713 682Q778 696 778 754L778 759Q778 841 728 886Q678 932 583 932Q485 932 427 889Q369 846 349 791L108 840Q157 988 286 1060Q414 1132 582 1132Q661 1132 742 1114Q822 1095 889 1052Q956 1008 997 934Q1038 859 1038 747L1038 0L789 0L789 154L779 154Q742 82 661 30Q580 -23 450 -23ZM517 170Q637 170 708 239Q780 308 780 401L780 533Q762 519 716 508Q670 498 618 490Q567 483 533 478Q445 466 386 430Q328 394 328 317Q328 245 381 208Q434 170 517 170Z" />
+    <path id="pou-g658" d="M620 -442Q418 -442 296 -368Q174 -294 132 -183L352 -104Q378 -152 438 -198Q497 -244 619 -244Q740 -244 813 -188Q886 -131 886 -11L886 200L864 200Q844 160 807 117Q770 74 708 46Q646 17 549 17Q421 17 316 78Q212 138 150 259Q89 380 89 562Q89 745 150 872Q212 1000 317 1066Q422 1132 551 1132Q650 1132 714 1099Q778 1066 816 1020Q854 973 874 933L888 933L888 1118L1143 1118L1143 -3Q1143 -153 1075 -250Q1007 -347 889 -394Q771 -442 620 -442ZM622 222Q749 222 818 313Q887 404 887 564Q887 723 819 820Q751 918 622 918Q490 918 422 817Q355 716 355 564Q355 409 423 316Q491 222 622 222Z" />
+    <path id="pou-g614" d="M632 -23Q463 -23 342 48Q220 119 154 248Q89 377 89 552Q89 724 154 854Q218 985 336 1058Q455 1132 615 1132Q751 1132 868 1072Q984 1013 1055 888Q1126 764 1126 568L1126 486L348 486Q353 337 432 259Q510 181 635 181Q721 181 782 218Q844 255 870 326L1109 277Q1069 142 944 60Q818 -23 632 -23ZM349 663L873 663Q861 783 796 856Q732 928 616 928Q497 928 428 852Q358 775 349 663Z" />
+    <path id="pou-g411" d="M83 1265L83 1490L1269 1490L1269 1265L810 1265L810 0L543 0L543 1265Z" />
+    <path id="pou-g852" d="M138 0L138 1118L390 1118L390 931L402 931Q432 1028 507 1080Q582 1133 678 1133Q728 1133 773 1126L773 887Q757 891 721 896Q685 900 650 900Q541 900 470 832Q398 765 398 658L398 0Z" />
+    <path id="pou-g586" d="M623 -23Q460 -23 340 50Q220 122 154 252Q89 381 89 553Q89 727 154 858Q220 988 340 1060Q460 1132 623 1132Q810 1132 940 1038Q1069 945 1105 781L862 730Q841 817 780 869Q719 921 625 921Q489 921 422 816Q354 711 354 554Q354 451 384 368Q414 285 474 236Q534 188 625 188Q721 188 782 242Q844 297 865 387L1108 336Q1072 169 942 73Q812 -23 623 -23Z" />
+    <path id="pou-g727" d="M138 0L138 1490L398 1490L398 667L417 667L820 1118L1125 1118L692 635L1151 0L839 0L494 479L398 376L398 0Z" />
+    <path id="pou-g1350" d="M185 0L819 1256L819 1266L83 1266L83 1490L1097 1490L1097 1260L463 0Z" />
+    <path id="pou-g1347" d="M618 -20Q472 -20 358 35Q243 90 176 186Q109 281 105 404L365 404Q370 312 443 254Q516 197 618 197Q737 197 814 277Q892 357 892 483Q892 610 812 692Q733 775 610 775Q542 775 478 750Q413 724 375 683L133 722L211 1490L1073 1490L1073 1266L432 1266L390 870L398 870Q440 919 516 950Q591 982 681 982Q816 982 922 918Q1029 855 1090 744Q1151 632 1151 489Q1151 341 1083 226Q1015 111 895 46Q775 -20 618 -20Z" />
+    <path id="pou-g1341" d="M676 -20Q404 -20 254 180Q103 381 103 744Q103 1106 254 1308Q405 1510 676 1510Q946 1510 1097 1308Q1248 1106 1248 744Q1248 381 1098 180Q947 -20 676 -20ZM676 204Q822 204 900 345Q979 486 979 744Q979 1003 900 1145Q822 1287 676 1287Q530 1287 451 1144Q372 1002 372 744Q372 486 450 345Q529 204 676 204Z" />
+    <path id="pou-g766" d="M138 0L138 1118L382 1118L390 905Q434 1024 520 1080Q607 1136 707 1136Q921 1136 994 893Q1039 1014 1136 1075Q1233 1136 1351 1136Q1502 1136 1604 1038Q1706 940 1706 754L1706 0L1446 0L1446 714Q1446 818 1389 866Q1332 914 1252 914Q1157 914 1103 855Q1049 796 1049 702L1049 0L795 0L795 726Q795 811 742 862Q689 914 606 914Q520 914 459 856Q398 797 398 685L398 0Z" />
+    <path id="pou-g689" d="M138 0L138 1118L398 1118L398 0ZM268 1276Q206 1276 162 1318Q117 1359 117 1419Q117 1478 162 1520Q206 1561 268 1561Q331 1561 376 1520Q420 1478 420 1419Q420 1359 376 1318Q331 1276 268 1276Z" />
+    <path id="pou-g397" d="M657 -26Q415 -26 272 88Q129 203 116 390L311 390Q319 306 368 252Q417 197 494 170Q570 144 657 144Q758 144 838 177Q919 210 966 270Q1013 330 1013 409Q1013 481 972 526Q932 571 865 600Q798 629 718 651L538 702Q358 753 258 848Q158 943 158 1091Q158 1217 226 1312Q294 1406 410 1458Q526 1510 670 1510Q817 1510 930 1458Q1043 1406 1108 1316Q1174 1227 1178 1114L992 1114Q979 1223 888 1282Q797 1342 664 1342Q519 1342 431 1274Q343 1205 343 1100Q343 1022 392 974Q440 927 506 900Q573 874 627 859L776 818Q836 802 908 774Q981 746 1047 700Q1113 653 1156 582Q1198 510 1198 406Q1198 284 1134 186Q1071 88 950 31Q829 -26 657 -26Z" />
+    <path id="pou-g843" d="M158 -418L158 1118L332 1118L332 939L352 939Q371 969 405 1014Q439 1060 503 1096Q567 1132 676 1132Q816 1132 922 1062Q1029 992 1090 862Q1150 733 1150 556Q1150 378 1090 248Q1030 118 924 47Q817 -24 677 -24Q571 -24 506 12Q441 49 406 96Q371 142 352 173L338 173L338 -418ZM650 137Q755 137 826 194Q896 250 932 346Q967 441 967 558Q967 674 932 768Q897 861 826 916Q756 971 650 971Q496 971 416 857Q336 743 336 558Q336 371 417 254Q498 137 650 137Z" />
+    <path id="pou-g597" d="M577 -24Q438 -24 331 47Q224 118 164 248Q104 378 104 556Q104 733 164 862Q225 992 332 1062Q439 1132 578 1132Q687 1132 751 1096Q815 1060 850 1014Q884 969 902 939L916 939L916 1490L1096 1490L1096 0L922 0L922 173L902 173Q884 142 848 96Q813 49 748 12Q684 -24 577 -24ZM604 137Q756 137 837 254Q918 371 918 558Q918 743 838 857Q759 971 604 971Q498 971 428 916Q357 861 322 768Q287 674 287 558Q287 441 322 346Q358 250 429 194Q500 137 604 137Z" />
+    <path id="pou-g1309" d="M620 -201L620 -20Q378 -6 234 116Q91 238 85 462L382 462Q389 362 454 306Q519 251 620 239L620 633L528 656Q339 702 232 800Q125 899 125 1061Q125 1187 188 1283Q252 1379 364 1438Q475 1496 620 1508L620 1691L740 1691L740 1508Q890 1499 1000 1440Q1111 1381 1172 1285Q1234 1189 1236 1065L941 1065Q934 1143 882 1190Q829 1238 740 1250L740 877L811 860Q936 831 1037 776Q1138 722 1197 636Q1256 549 1256 424Q1256 232 1120 112Q985 -7 740 -20L740 -201ZM740 240Q836 253 892 302Q949 352 949 426Q949 495 894 534Q840 574 740 602ZM620 908L620 1249Q532 1237 485 1191Q438 1145 438 1081Q438 1010 491 970Q544 931 620 908Z" />
+    <path id="pou-g1342" d="M749 1490L749 0L444 0L444 1221L434 1221L93 980L93 1259L422 1490Z" />
+    <path id="pou-g1502" d="M342 -19Q269 -19 219 30Q169 80 169 153Q169 226 219 276Q269 325 342 325Q415 325 465 276Q515 226 515 153Q515 80 465 30Q415 -19 342 -19Z" />
+    <path id="pou-g1343" d="M124 0L124 220L652 715Q753 814 808 888Q862 961 862 1051Q862 1151 796 1208Q731 1266 631 1266Q527 1266 464 1204Q402 1142 402 1033L110 1033Q110 1178 176 1286Q243 1393 361 1452Q479 1510 633 1510Q791 1510 909 1454Q1027 1397 1092 1298Q1158 1199 1158 1070Q1158 987 1126 906Q1093 825 1010 724Q926 624 773 484L548 262L548 251L1178 251L1178 0Z" />
+    <path id="pou-g1345" d="M659 -20Q497 -20 372 36Q246 91 174 190Q101 289 99 418L406 418Q410 334 482 284Q554 233 660 233Q770 233 840 290Q910 346 910 437Q910 529 836 588Q762 646 632 646L494 646L494 873L632 873Q741 873 810 928Q878 983 878 1073Q878 1159 818 1212Q759 1266 662 1266Q565 1266 494 1215Q424 1164 422 1077L128 1077Q130 1204 201 1302Q272 1400 392 1455Q513 1510 664 1510Q817 1510 932 1454Q1047 1398 1110 1303Q1174 1208 1174 1092Q1174 966 1096 882Q1019 799 895 775L895 764Q1058 743 1143 650Q1228 556 1228 417Q1228 290 1155 192Q1082 93 954 36Q825 -20 659 -20Z" />
+    <path id="pou-g73" d="M783 -20Q592 -20 442 72Q293 165 208 336Q122 508 122 744Q122 981 208 1152Q293 1324 442 1417Q592 1510 783 1510Q934 1510 1060 1452Q1187 1393 1272 1284Q1358 1175 1384 1021L1194 1021Q1173 1123 1112 1193Q1052 1263 966 1298Q880 1334 783 1334Q649 1334 541 1266Q433 1198 370 1066Q307 935 307 744Q307 554 370 422Q434 291 542 224Q650 156 783 156Q881 156 966 192Q1052 228 1112 298Q1173 368 1194 469L1384 469Q1358 318 1274 208Q1189 98 1062 39Q936 -20 783 -20Z" />
+    <path id="pou-g1352" d="M636 -22Q489 -22 376 36Q262 94 193 193Q124 292 109 415L411 415Q429 335 488 288Q547 241 636 241Q783 241 860 370Q938 499 938 720L928 720Q877 623 776 567Q676 511 554 511Q421 511 318 573Q214 635 154 744Q94 853 94 993Q94 1143 164 1261Q234 1379 358 1446Q483 1513 649 1512Q761 1511 866 1473Q972 1435 1056 1350Q1139 1265 1188 1126Q1237 986 1237 781Q1237 530 1163 350Q1089 170 954 74Q819 -22 636 -22ZM647 735Q720 735 779 772Q838 808 872 868Q907 929 907 1003Q907 1075 874 1135Q840 1195 782 1232Q724 1268 649 1268Q576 1268 518 1232Q459 1197 425 1136Q391 1076 391 1001Q391 888 464 812Q536 735 647 735Z" />
+    <path id="pou-g281" d="M180 0L180 1490L370 1490L370 168L1060 168L1060 0Z" />
+    <path id="pou-g915" d="M537 -14Q368 -14 263 91Q158 196 158 408L158 1118L338 1118L338 423Q338 294 406 221Q474 148 591 148Q711 148 792 226Q872 305 872 448L872 1118L1053 1118L1053 0L879 0L879 209Q824 87 736 36Q647 -14 537 -14Z" />
+    <path id="pou-g1505" d="M342 -19Q269 -19 219 30Q169 80 169 153Q169 226 219 276Q269 325 342 325Q415 325 465 276Q515 226 515 153Q515 80 465 30Q415 -19 342 -19ZM342 723Q269 723 219 772Q169 822 169 895Q169 968 219 1018Q269 1067 342 1067Q415 1067 465 1018Q515 968 515 895Q515 822 465 772Q415 723 342 723Z" />
+    <path id="pou-g1346" d="M101 265L101 506L724 1490L1107 1490L1107 511L1293 511L1293 265L1107 265L1107 0L814 0L814 265ZM820 511L820 1154L808 1154L409 523L409 511Z" />
+    <path id="pou-g84" d="M645 0L180 0L180 1490L664 1490Q882 1490 1036 1401Q1191 1312 1274 1146Q1356 979 1356 748Q1356 515 1273 348Q1190 180 1031 90Q872 0 645 0ZM370 168L633 168Q905 168 1038 322Q1172 477 1172 748Q1172 1017 1041 1170Q910 1322 651 1322L370 1322Z" />
+    <path id="pou-g736" d="M338 1490L338 0L158 0L158 1490Z" />
+    <path id="pou-g647" d="M726 1118L726 914L484 914L484 0L225 0L225 914L20 914L20 1118L225 1118L225 1225Q225 1336 272 1410Q319 1485 398 1522Q476 1560 572 1560Q641 1560 694 1549Q747 1538 772 1529L719 1327Q702 1332 678 1338Q653 1343 620 1343Q547 1343 516 1307Q484 1271 484 1205L484 1118Z" />
+    <path id="pou-g849" d="M1141 -418L881 -418L881 177L870 177Q849 137 811 91Q773 45 710 12Q646 -20 550 -20Q418 -20 314 48Q209 115 149 244Q89 373 89 557Q89 743 150 872Q211 1000 316 1066Q420 1132 549 1132Q649 1132 712 1098Q776 1065 813 1018Q850 972 870 933L886 933L886 1118L1141 1118ZM621 194Q748 194 817 294Q886 395 886 558Q886 721 818 820Q749 918 621 918Q489 918 422 816Q355 714 355 558Q355 401 422 298Q490 194 621 194Z" />
   </defs>
-
-  <rect width="800" height="500" fill="url(#bg)"/>
-  <rect width="800" height="500" fill="url(#glow)"/>
-
+  <rect width="800" height="500" fill="url(#bg)" />
+  <rect width="800" height="500" fill="url(#glow)" />
   <!-- Floating badge -->
-  <rect x="616" y="26" width="112" height="32" rx="16" fill="#0e1a2d" stroke="#fff" stroke-opacity=".16"/>
-  <text x="672" y="47" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#7dd3fc">Python · Qt6</text>
-
+  <rect x="616" y="26" width="112" height="32" rx="16" fill="#0e1a2d" stroke="#fff" stroke-opacity=".16" />
+  <g transform="translate(635.953 47) scale(0.005859375 -0.005859375)" fill="#7dd3fc">
+    <use xlink:href="#pou-g375" x="0" />
+    <use xlink:href="#pou-g998" x="1321" />
+    <use xlink:href="#pou-g889" x="2526" />
+    <use xlink:href="#pou-g670" x="3249" />
+    <use xlink:href="#pou-g790" x="4503" />
+    <use xlink:href="#pou-g773" x="5750" />
+    <use xlink:href="#pou-g1509" x="7519" />
+    <use xlink:href="#pou-g382" x="8688" />
+    <use xlink:href="#pou-g889" x="10271" />
+    <use xlink:href="#pou-g1349" x="10994" />
+  </g>
   <!-- App window -->
-  <rect x="72" y="54" width="656" height="392" rx="20" fill="#0d1626" stroke="#fff" stroke-opacity=".15"/>
-  <line x1="72" y1="98" x2="728" y2="98" stroke="#fff" stroke-opacity=".1"/>
-  <circle cx="98" cy="76" r="5" fill="#fb7185" fill-opacity=".8"/>
-  <circle cx="116" cy="76" r="5" fill="#fbbf24" fill-opacity=".8"/>
-  <circle cx="134" cy="76" r="5" fill="#4ade80" fill-opacity=".8"/>
-  <text x="156" y="80" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#94a3b8">OR Usage Tracker</text>
-  <circle cx="688" cy="76" r="5" fill="#34d399"/>
-  <rect x="652" y="72" width="26" height="8" rx="4" fill="#fff" fill-opacity=".16"/>
-
+  <rect x="72" y="54" width="656" height="392" rx="20" fill="#0d1626" stroke="#fff" stroke-opacity=".15" />
+  <line x1="72" y1="98" x2="728" y2="98" stroke="#fff" stroke-opacity=".1" />
+  <circle cx="98" cy="76" r="5" fill="#fb7185" fill-opacity=".8" />
+  <circle cx="116" cy="76" r="5" fill="#fbbf24" fill-opacity=".8" />
+  <circle cx="134" cy="76" r="5" fill="#4ade80" fill-opacity=".8" />
+  <g transform="translate(156 80) scale(0.0063476562 -0.0063476562)" fill="#94a3b8">
+    <use xlink:href="#pou-g321" x="0" />
+    <use xlink:href="#pou-g384" x="1574" />
+    <use xlink:href="#pou-g424" x="3426" />
+    <use xlink:href="#pou-g871" x="4933" />
+    <use xlink:href="#pou-g507" x="6058" />
+    <use xlink:href="#pou-g658" x="7234" />
+    <use xlink:href="#pou-g614" x="8515" />
+    <use xlink:href="#pou-g411" x="10242" />
+    <use xlink:href="#pou-g852" x="11594" />
+    <use xlink:href="#pou-g507" x="12407" />
+    <use xlink:href="#pou-g586" x="13583" />
+    <use xlink:href="#pou-g727" x="14776" />
+    <use xlink:href="#pou-g614" x="15942" />
+    <use xlink:href="#pou-g852" x="17153" />
+  </g>
+  <circle cx="688" cy="76" r="5" fill="#34d399" />
+  <rect x="652" y="72" width="26" height="8" rx="4" fill="#fff" fill-opacity=".16" />
   <!-- Quota progress -->
-  <rect x="104" y="122" width="118" height="8" rx="4" fill="#fff" fill-opacity=".28"/>
-  <text x="696" y="131" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#86efac">750 remaining</text>
-  <rect x="104" y="142" width="592" height="14" rx="7" fill="#fff" fill-opacity=".07"/>
-  <rect x="104" y="142" width="150" height="14" rx="7" fill="url(#quota)"/>
-  <circle cx="254" cy="149" r="9" fill="#0d1626" stroke="#2dd4bf" stroke-width="3"/>
-
+  <rect x="104" y="122" width="118" height="8" rx="4" fill="#fff" fill-opacity=".28" />
+  <g transform="translate(612.773 131) scale(0.005859375 -0.005859375)" fill="#86efac">
+    <use xlink:href="#pou-g1350" x="0" />
+    <use xlink:href="#pou-g1347" x="1180" />
+    <use xlink:href="#pou-g1341" x="2434" />
+    <use xlink:href="#pou-g852" x="4301" />
+    <use xlink:href="#pou-g614" x="5114" />
+    <use xlink:href="#pou-g766" x="6325" />
+    <use xlink:href="#pou-g507" x="8169" />
+    <use xlink:href="#pou-g689" x="9345" />
+    <use xlink:href="#pou-g773" x="9881" />
+    <use xlink:href="#pou-g689" x="11134" />
+    <use xlink:href="#pou-g773" x="11670" />
+    <use xlink:href="#pou-g658" x="12923" />
+  </g>
+  <rect x="104" y="142" width="592" height="14" rx="7" fill="#fff" fill-opacity=".07" />
+  <rect x="104" y="142" width="150" height="14" rx="7" fill="url(#quota)" />
+  <circle cx="254" cy="149" r="9" fill="#0d1626" stroke="#2dd4bf" stroke-width="3" />
   <!-- Stat cards -->
-  <rect x="104" y="180" width="186" height="86" rx="14" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".08"/>
-  <text x="120" y="206" font-family="Inter, Arial, sans-serif" font-size="11" fill="#94a3b8">Spending today</text>
-  <text x="120" y="242" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700" fill="#e2e8f0">$1.23</text>
-
-  <rect x="306" y="180" width="186" height="86" rx="14" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".08"/>
-  <text x="322" y="206" font-family="Inter, Arial, sans-serif" font-size="11" fill="#94a3b8">Credits remaining</text>
-  <text x="322" y="242" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700" fill="#e2e8f0">$99.00</text>
-
-  <rect x="508" y="180" width="188" height="86" rx="14" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".08"/>
-  <text x="524" y="206" font-family="Inter, Arial, sans-serif" font-size="11" fill="#94a3b8">Last updated</text>
-  <text x="524" y="242" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="700" fill="#e2e8f0">10:42</text>
-
+  <rect x="104" y="180" width="186" height="86" rx="14" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".08" />
+  <g transform="translate(120 206) scale(0.0053710938 -0.0053710938)" fill="#94a3b8">
+    <use xlink:href="#pou-g397" x="0" />
+    <use xlink:href="#pou-g843" x="1314" />
+    <use xlink:href="#pou-g614" x="2568" />
+    <use xlink:href="#pou-g773" x="3762" />
+    <use xlink:href="#pou-g597" x="4972" />
+    <use xlink:href="#pou-g689" x="6226" />
+    <use xlink:href="#pou-g773" x="6722" />
+    <use xlink:href="#pou-g658" x="7932" />
+    <use xlink:href="#pou-g889" x="9764" />
+    <use xlink:href="#pou-g790" x="10434" />
+    <use xlink:href="#pou-g597" x="11662" />
+    <use xlink:href="#pou-g507" x="12916" />
+    <use xlink:href="#pou-g998" x="14066" />
+  </g>
+  <g transform="translate(120 242) scale(0.012207031 -0.012207031)" fill="#e2e8f0">
+    <use xlink:href="#pou-g1309" x="0" />
+    <use xlink:href="#pou-g1342" x="1341" />
+    <use xlink:href="#pou-g1502" x="2224" />
+    <use xlink:href="#pou-g1343" x="2908" />
+    <use xlink:href="#pou-g1345" x="4198" />
+  </g>
+  <rect x="306" y="180" width="186" height="86" rx="14" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".08" />
+  <g transform="translate(322 206) scale(0.0053710938 -0.0053710938)" fill="#94a3b8">
+    <use xlink:href="#pou-g73" x="0" />
+    <use xlink:href="#pou-g852" x="1496" />
+    <use xlink:href="#pou-g614" x="2267" />
+    <use xlink:href="#pou-g597" x="3461" />
+    <use xlink:href="#pou-g689" x="4715" />
+    <use xlink:href="#pou-g889" x="5211" />
+    <use xlink:href="#pou-g871" x="5881" />
+    <use xlink:href="#pou-g852" x="7538" />
+    <use xlink:href="#pou-g614" x="8309" />
+    <use xlink:href="#pou-g766" x="9503" />
+    <use xlink:href="#pou-g507" x="11297" />
+    <use xlink:href="#pou-g689" x="12447" />
+    <use xlink:href="#pou-g773" x="12943" />
+    <use xlink:href="#pou-g689" x="14153" />
+    <use xlink:href="#pou-g773" x="14649" />
+    <use xlink:href="#pou-g658" x="15859" />
+  </g>
+  <g transform="translate(322 242) scale(0.012207031 -0.012207031)" fill="#e2e8f0">
+    <use xlink:href="#pou-g1309" x="0" />
+    <use xlink:href="#pou-g1352" x="1341" />
+    <use xlink:href="#pou-g1352" x="2671" />
+    <use xlink:href="#pou-g1502" x="4001" />
+    <use xlink:href="#pou-g1341" x="4685" />
+    <use xlink:href="#pou-g1341" x="6066" />
+  </g>
+  <rect x="508" y="180" width="188" height="86" rx="14" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".08" />
+  <g transform="translate(524 206) scale(0.0053710938 -0.0053710938)" fill="#94a3b8">
+    <use xlink:href="#pou-g281" x="0" />
+    <use xlink:href="#pou-g507" x="1158" />
+    <use xlink:href="#pou-g871" x="2308" />
+    <use xlink:href="#pou-g889" x="3389" />
+    <use xlink:href="#pou-g915" x="4635" />
+    <use xlink:href="#pou-g843" x="5846" />
+    <use xlink:href="#pou-g597" x="7100" />
+    <use xlink:href="#pou-g507" x="8354" />
+    <use xlink:href="#pou-g889" x="9504" />
+    <use xlink:href="#pou-g614" x="10174" />
+    <use xlink:href="#pou-g597" x="11368" />
+  </g>
+  <g transform="translate(524 242) scale(0.012207031 -0.012207031)" fill="#e2e8f0">
+    <use xlink:href="#pou-g1342" x="0" />
+    <use xlink:href="#pou-g1341" x="883" />
+    <use xlink:href="#pou-g1505" x="2264" />
+    <use xlink:href="#pou-g1346" x="2948" />
+    <use xlink:href="#pou-g1343" x="4333" />
+  </g>
   <!-- Usage chart -->
-  <rect x="104" y="284" width="592" height="140" rx="16" fill="#fff" fill-opacity=".03" stroke="#fff" stroke-opacity=".08"/>
-  <text x="122" y="308" font-family="Inter, Arial, sans-serif" font-size="11" fill="#94a3b8">Daily usage</text>
-  <rect x="604" y="296" width="74" height="18" rx="9" fill="#2dd4bf" fill-opacity=".14"/>
-  <circle cx="640" cy="305" r="3" fill="#2dd4bf"/>
-  <line x1="122" y1="344" x2="680" y2="344" stroke="#fff" stroke-opacity=".06"/>
-  <line x1="122" y1="370" x2="680" y2="370" stroke="#fff" stroke-opacity=".06"/>
-  <line x1="122" y1="396" x2="680" y2="396" stroke="#fff" stroke-opacity=".06"/>
-  <path d="M122 396 C 156 386, 184 398, 218 382 S 282 356, 320 368 S 384 342, 424 350 S 490 326, 534 334 S 606 312, 680 322 V404 H122 Z" fill="url(#area)"/>
-  <path d="M122 396 C 156 386, 184 398, 218 382 S 282 356, 320 368 S 384 342, 424 350 S 490 326, 534 334 S 606 312, 680 322" fill="none" stroke="url(#line)" stroke-width="3.5" stroke-linecap="round"/>
-  <circle cx="424" cy="350" r="5.5" fill="#0d1626" stroke="#2dd4bf" stroke-width="3"/>
-  <circle cx="534" cy="334" r="5.5" fill="#0d1626" stroke="#60a5fa" stroke-width="3"/>
-
+  <rect x="104" y="284" width="592" height="140" rx="16" fill="#fff" fill-opacity=".03" stroke="#fff" stroke-opacity=".08" />
+  <g transform="translate(122 308) scale(0.0053710938 -0.0053710938)" fill="#94a3b8">
+    <use xlink:href="#pou-g84" x="0" />
+    <use xlink:href="#pou-g507" x="1478" />
+    <use xlink:href="#pou-g689" x="2628" />
+    <use xlink:href="#pou-g736" x="3124" />
+    <use xlink:href="#pou-g998" x="3620" />
+    <use xlink:href="#pou-g915" x="5347" />
+    <use xlink:href="#pou-g871" x="6558" />
+    <use xlink:href="#pou-g507" x="7639" />
+    <use xlink:href="#pou-g658" x="8789" />
+    <use xlink:href="#pou-g614" x="10045" />
+  </g>
+  <rect x="604" y="296" width="74" height="18" rx="9" fill="#2dd4bf" fill-opacity=".14" />
+  <circle cx="640" cy="305" r="3" fill="#2dd4bf" />
+  <line x1="122" y1="344" x2="680" y2="344" stroke="#fff" stroke-opacity=".06" />
+  <line x1="122" y1="370" x2="680" y2="370" stroke="#fff" stroke-opacity=".06" />
+  <line x1="122" y1="396" x2="680" y2="396" stroke="#fff" stroke-opacity=".06" />
+  <path d="M122 396 C 156 386, 184 398, 218 382 S 282 356, 320 368 S 384 342, 424 350 S 490 326, 534 334 S 606 312, 680 322 V404 H122 Z" fill="url(#area)" />
+  <path d="M122 396 C 156 386, 184 398, 218 382 S 282 356, 320 368 S 384 342, 424 350 S 490 326, 534 334 S 606 312, 680 322" fill="none" stroke="url(#line)" stroke-width="3.5" stroke-linecap="round" />
+  <circle cx="424" cy="350" r="5.5" fill="#0d1626" stroke="#2dd4bf" stroke-width="3" />
+  <circle cx="534" cy="334" r="5.5" fill="#0d1626" stroke="#60a5fa" stroke-width="3" />
   <!-- Tray chip -->
-  <rect x="38" y="402" width="220" height="56" rx="16" fill="#0e1a2d" stroke="#2dd4bf" stroke-opacity=".4"/>
-  <circle cx="68" cy="430" r="15" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="4"/>
-  <circle cx="68" cy="430" r="15" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round" stroke-dasharray="70 24" transform="rotate(-90 68 430)"/>
-  <text x="94" y="427" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">750 free requests</text>
-  <text x="94" y="443" font-family="Inter, Arial, sans-serif" font-size="10" fill="#94a3b8">last updated 10:42</text>
+  <rect x="38" y="402" width="220" height="56" rx="16" fill="#0e1a2d" stroke="#2dd4bf" stroke-opacity=".4" />
+  <circle cx="68" cy="430" r="15" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="4" />
+  <circle cx="68" cy="430" r="15" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round" stroke-dasharray="70 24" transform="rotate(-90 68 430)" />
+  <g transform="translate(94 427) scale(0.005859375 -0.005859375)" fill="#e2e8f0">
+    <use xlink:href="#pou-g1350" x="0" />
+    <use xlink:href="#pou-g1347" x="1180" />
+    <use xlink:href="#pou-g1341" x="2434" />
+    <use xlink:href="#pou-g647" x="4301" />
+    <use xlink:href="#pou-g852" x="5097" />
+    <use xlink:href="#pou-g614" x="5910" />
+    <use xlink:href="#pou-g614" x="7121" />
+    <use xlink:href="#pou-g852" x="8848" />
+    <use xlink:href="#pou-g614" x="9661" />
+    <use xlink:href="#pou-g849" x="10872" />
+    <use xlink:href="#pou-g915" x="12150" />
+    <use xlink:href="#pou-g614" x="13404" />
+    <use xlink:href="#pou-g871" x="14615" />
+    <use xlink:href="#pou-g889" x="15740" />
+    <use xlink:href="#pou-g871" x="16463" />
+  </g>
+  <g transform="translate(94 443) scale(0.0048828125 -0.0048828125)" fill="#94a3b8">
+    <use xlink:href="#pou-g736" x="0" />
+    <use xlink:href="#pou-g507" x="496" />
+    <use xlink:href="#pou-g871" x="1646" />
+    <use xlink:href="#pou-g889" x="2727" />
+    <use xlink:href="#pou-g915" x="3973" />
+    <use xlink:href="#pou-g843" x="5184" />
+    <use xlink:href="#pou-g597" x="6438" />
+    <use xlink:href="#pou-g507" x="7692" />
+    <use xlink:href="#pou-g889" x="8842" />
+    <use xlink:href="#pou-g614" x="9512" />
+    <use xlink:href="#pou-g597" x="10706" />
+    <use xlink:href="#pou-g1342" x="12536" />
+    <use xlink:href="#pou-g1341" x="13369" />
+    <use xlink:href="#pou-g1505" x="14661" />
+    <use xlink:href="#pou-g1346" x="15251" />
+    <use xlink:href="#pou-g1343" x="16574" />
+  </g>
 </svg>
