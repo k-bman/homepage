@@ -19,7 +19,7 @@
   <meta property="og:image" content="https://k-bman.github.io/homepage/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Kevin Broman — Web Developer. Fast, accessible, and thoughtful websites and web apps.">
+  <meta property="og:image:alt" content="Kevin Broman, Web Developer. Fast, accessible, and thoughtful websites and web apps.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Kevin Broman | Web Developer">
   <meta name="twitter:description" content="Fast, accessible, and thoughtful websites and web apps.">
@@ -28,6 +28,65 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Structured data for search engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://k-bman.github.io/homepage/#person",
+        "name": "Kevin Broman",
+        "url": "https://k-bman.github.io/homepage/",
+        "jobTitle": "Web Developer",
+        "email": "mailto:kbroman19@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Freeport",
+          "addressRegion": "IL",
+          "addressCountry": "US"
+        },
+        "knowsAbout": [
+          "Web Development",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Unity",
+          "C#",
+          "Godot",
+          "AI-Assisted Programming",
+          "Linux",
+          "Windows"
+        ],
+        "sameAs": ["https://github.com/k-bman"]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://k-bman.github.io/homepage/#service",
+        "name": "Kevin Broman Web Development",
+        "url": "https://k-bman.github.io/homepage/",
+        "founder": { "@id": "https://k-bman.github.io/homepage/#person" },
+        "description": "Freelance web development services building fast, accessible, and thoughtful websites.",
+        "email": "mailto:kbroman19@gmail.com",
+        "areaServed": "Worldwide",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Freeport",
+          "addressRegion": "IL",
+          "addressCountry": "US"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://k-bman.github.io/homepage/#website",
+        "url": "https://k-bman.github.io/homepage/",
+        "name": "Kevin Broman | Web Developer",
+        "publisher": { "@id": "https://k-bman.github.io/homepage/#person" }
+      }
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
