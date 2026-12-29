@@ -955,36 +955,121 @@ h1, h2, h3, h4, p, dl, dd {
   margin-inline: auto;
 }
 
-.contact-card > p:not(.eyebrow):not(.copy-status) {
+.contact-card .contact-intro {
   max-width: 56ch;
   margin-inline: auto;
   color: var(--text-soft);
   line-height: 1.75;
 }
 
-.contact-actions {
+.contact-form {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin-top: 30px;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 620px;
+  margin: 28px auto 0;
+  text-align: left;
 }
 
-.copy-status {
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.form-field label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #a9b4c8;
+}
+
+.contact-form input:not([type="hidden"]):not([type="checkbox"]),
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: rgba(7, 10, 15, 0.5);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.93rem;
+  line-height: 1.5;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.contact-form textarea {
+  min-height: 132px;
+  resize: vertical;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #6b768c;
+}
+
+.contact-form input:not([type="hidden"]):not([type="checkbox"]):focus,
+.contact-form textarea:focus {
+  border-color: rgba(147, 197, 253, 0.65);
+  background: rgba(7, 10, 15, 0.72);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.18);
+}
+
+.contact-form .form-honeypot {
+  display: none;
+}
+
+.contact-submit {
+  align-self: center;
+  min-width: 190px;
+  margin-top: 4px;
+}
+
+.contact-submit:disabled {
+  opacity: 0.7;
+  cursor: wait;
+  transform: none;
+}
+
+.form-status {
   min-height: 1.3em;
-  margin-top: 14px;
-  font-size: 0.85rem;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.form-status.is-success {
   color: #86efac;
 }
 
-.copy-status.is-error {
+.form-status.is-error {
   color: #fca5a5;
 }
 
-.copy-btn.is-copied {
-  border-color: rgba(52, 211, 153, 0.55);
-  background: rgba(52, 211, 153, 0.12);
-  color: #86efac;
+.contact-direct {
+  margin: 24px auto 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.contact-direct a {
+  color: var(--accent-light);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.contact-direct a:hover {
+  color: #fff;
 }
 
 /* ---------- 9. Footer ---------- */
@@ -1150,7 +1235,11 @@ h1, h2, h3, h4, p, dl, dd {
     flex-basis: 100%;
   }
 
-  .contact-actions .btn {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-submit {
     width: 100%;
   }
 }

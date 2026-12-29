@@ -292,88 +292,75 @@ function initActiveNav() {
   updateFromScroll();
 }
 
-/* ---------- 6. Copy email button ---------- */
-function initCopyEmail() {
-  const button = document.querySelector(".copy-btn");
-  const status = document.querySelector(".copy-status");
-  if (!button) return;
+/* ---------- 6. Contact form (Web3Forms) ---------- */
+function initContactForm() {
+  const form = document.getElementById("contact-form");
+  if (!form) return;
 
-  const email = button.dataset.email;
-  const label = button.querySelector(".copy-label");
-  let resetTimer = null;
+  const status = form.querySelector(".form-status");
+  const submit = form.querySelector('button[type="submit"]');
+  const label = form.querySelector(".submit-label");
+  const originalLabel = label ? label.textContent : "Send message";
+  let sending = false;
 
-  const showStatus = (message, isError = false) => {
+  const showStatus = (message, type = "") => {
     if (!status) return;
     status.textContent = message;
-    status.classList.toggle("is-error", isError);
+    status.classList.toggle("is-error", type === "error");
+    status.classList.toggle("is-success", type === "success");
   };
 
-  const resetButton = () => {
-    button.classList.remove("is-copied");
-    if (label) label.textContent = "Copy email";
-  };
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (sending) return;
 
-  const clearResetTimer = () => {
-    clearTimeout(resetTimer);
-    resetTimer = null;
-  };
-
-  const showCopyFailed = () => {
-    clearResetTimer();
-    resetButton();
-    showStatus(`Couldn't copy automatically — my email is ${email}`, true);
-  };
-
-  const showCopied = () => {
-    clearResetTimer();
-    button.classList.add("is-copied");
-    if (label) label.textContent = "Copied!";
-    showStatus("Email copied to your clipboard.");
-    resetTimer = setTimeout(() => {
-      resetButton();
-      showStatus("");
-      resetTimer = null;
-    }, 2200);
-  };
-
-  // Fallback for browsers / file:// pages without the Clipboard API
-  const legacyCopy = (text) => {
-    if (typeof document.execCommand !== "function") return false;
-    const ta = document.createElement("textarea");
-    ta.value = text;
-    ta.setAttribute("readonly", "");
-    ta.style.position = "fixed";
-    ta.style.top = "0";
-    ta.style.left = "-9999px";
-    ta.style.opacity = "0";
-    document.body.appendChild(ta);
-    ta.focus({ preventScroll: true });
-    ta.select();
-    let ok = false;
-    try {
-      ok = document.execCommand("copy");
-    } catch {
-      ok = false;
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
     }
-    ta.remove();
-    button.focus({ preventScroll: true });
-    return ok;
-  };
 
-  button.addEventListener("click", async () => {
-    if (!email) return;
+    sending = true;
+    if (submit) submit.disabled = true;
+    if (label) label.textContent = "Sending...";
+    showStatus("");
+
     try {
-      if (navigator.clipboard && window.isSecureContext) {
-        await navigator.clipboard.writeText(email);
-        showCopied();
-      } else if (legacyCopy(email)) {
-        showCopied();
+      const formData = new FormData(form);
+      const response = await fetch(form.action, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(Object.fromEntries(formData)),
+      });
+
+      let result = null;
+      try {
+        result = await response.json();
+      } catch {
+        result = null;
+      }
+
+      if (response.ok && result && result.success) {
+        form.reset();
+        showStatus("Thanks! Your message has been sent. I'll get back to you soon.", "success");
       } else {
-        showCopyFailed();
+        showStatus(
+          (result && result.message) ||
+            "Something went wrong sending your message. Please try again or email me directly.",
+          "error"
+        );
       }
     } catch {
-      if (legacyCopy(email)) showCopied();
-      else showCopyFailed();
+      showStatus(
+        "Couldn't send your message. Please check your connection and try again, or email me directly.",
+        "error"
+      );
+    } finally {
+      sending = false;
+      if (submit) submit.disabled = false;
+      if (label) label.textContent = originalLabel;
     }
   });
 }
@@ -393,5 +380,5 @@ document.addEventListener("DOMContentLoaded", () => {
   run(initMobileNav);
   run(initScrollReveal);
   run(initActiveNav);
-  run(initCopyEmail);
+  run(initContactForm);
 });

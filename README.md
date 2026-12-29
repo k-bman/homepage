@@ -32,7 +32,7 @@ homepage/
 
 You don't need anything installed — just **double-click `index.html`** to open it in a browser.
 
-For a more accurate preview (and to test the "Copy email" button), run a tiny local server from inside the `homepage` folder:
+For a more accurate preview (and to test the contact form), run a tiny local server from inside the `homepage` folder:
 
 ```bash
 python3 -m http.server 8000
@@ -56,7 +56,7 @@ Here's a quick reference:
   - Replace the thumbnail `<img src="assets/project-....svg">` with a screenshot of your real project (e.g. `assets/my-project.png`), keeping `alt` text descriptive.
 - [x] **About** — bio paragraphs, skills chips, experience timeline and location badge.
 - [x] **Photo** — uses `assets/portrait.jpg` (square images around 900×900 look best) and serves WebP versions at 600 and 900 px. If you replace the photo, re-export `portrait-600.webp` and `portrait-900.webp` too.
-- [x] **Contact** — your email address appears in **two** places: the `mailto:` link and the copy button's `data-email` attribute.
+- [x] **Contact** — the contact form is powered by **Web3Forms**; its access key is in the hidden `access_key` input inside `#contact-form`. The direct email link appears in the hero and under the form (`mailto:kbroman19@gmail.com`).
 - [x] **Social preview** — Open Graph/Twitter tags, canonical URL and `assets/og-image.jpg` (1200×630) are set up.
 
 Tip: keep the page's colour palette consistent by editing the CSS variables at the top of `styles.css` (`--accent`, `--accent-2`, etc.).
@@ -110,4 +110,4 @@ If you ever buy a domain (e.g. `kevinbroman.dev`), you can connect it in **Setti
 
 - **The site is fully responsive** — it adapts to phones, tablets and desktops.
 - **No dependencies to install** — only the two Google Fonts links in `<head>` (Inter + JetBrains Mono). Without internet it falls back to system fonts gracefully.
-- **Built-in extras** — mobile hamburger menu, scroll-reveal animations, active nav highlighting, copy-email button, reduced-motion support, JSON-LD structured data, `robots.txt`, `sitemap.xml`, and a matching favicon/apple-touch icon set.
+- **Built-in extras** — mobile hamburger menu, scroll-reveal animations, active nav highlighting, Web3Forms contact form with inline success/error feedback, reduced-motion support, JSON-LD structured data, `robots.txt`, `sitemap.xml`, and a matching favicon/apple-touch icon set.
