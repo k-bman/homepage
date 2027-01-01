@@ -191,7 +191,16 @@ function initActiveNav() {
   };
 
   // Work out the current section from scroll position alone, so there are no
-  // observer race conditions or "blank" moments between sections.
+  // observer race conditions or "blank" moments between sections. A small
+  // hysteresis band around each boundary prevents rapid back-and-forth
+  // switching (and visible flicker) when trackpad momentum jitters there.
+  const HYSTERESIS = 64;
+
+  const idForIndex = (index) => {
+    const id = index >= 0 && index < sections.length ? sections[index].id : "";
+    return linkById.has(id) ? id : "";
+  };
+
   const updateFromScroll = () => {
     if (lockedId !== null) return;
 
@@ -201,17 +210,29 @@ function initActiveNav() {
     }
 
     const line = window.scrollY + headerOffset;
-    let current = "";
+    let rawIndex = 0;
     for (let i = 0; i < sections.length; i++) {
-      if (sectionTops[i] <= line) current = sections[i].id;
+      if (sectionTops[i] <= line) rawIndex = i;
       else break;
     }
 
     // At the very bottom of the page, keep the last section highlighted.
     const atBottom = window.innerHeight + window.scrollY >= pageHeight - 2;
-    if (atBottom) current = sections[sections.length - 1].id;
+    if (atBottom) rawIndex = sections.length - 1;
 
-    setActive(current);
+    const activeIndex = sections.findIndex((section) => section.id === activeId);
+
+    if (activeIndex !== -1 && rawIndex !== activeIndex) {
+      if (rawIndex > activeIndex) {
+        // Scrolling down: wait until the next section is clearly past the line.
+        if (line < sectionTops[activeIndex + 1] + HYSTERESIS) return;
+      } else {
+        // Scrolling up: wait until the current section is clearly below the line.
+        if (line >= sectionTops[activeIndex] - HYSTERESIS) return;
+      }
+    }
+
+    setActive(idForIndex(rawIndex));
   };
 
   let resizeFrame = 0;
